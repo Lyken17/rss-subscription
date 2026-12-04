@@ -5,18 +5,6 @@
 		<link>http://mikanani.me/RSS/Classic</link>
 		<description>lolihouse-recent-7-days</description>
 		<item>
-			<guid isPermaLink="false">[LoliHouse] FX战士久留美 / FX Senshi Kurumi-chan - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]</guid>
-			<link>https://mikanani.me/Home/Episode/860e7c005661b77785f1f1ad70deef96f3f9c383</link>
-			<title>[LoliHouse] FX战士久留美 / FX Senshi Kurumi-chan - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]</title>
-			<description>[LoliHouse] FX战士久留美 / FX Senshi Kurumi-chan - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][311.72 MB]</description>
-			<torrent xmlns="https://mikanani.me/0.1/">
-				<link>https://mikanani.me/Home/Episode/860e7c005661b77785f1f1ad70deef96f3f9c383</link>
-				<contentLength>326862112</contentLength>
-				<pubDate>2026-11-27T11:35:42.193</pubDate>
-			</torrent>
-			<enclosure type="application/x-bittorrent" length="326862112" url="https://mikanani.me/Download/20261127/860e7c005661b77785f1f1ad70deef96f3f9c383.torrent"></enclosure>
-		</item>
-		<item>
 			<guid isPermaLink="false">[LoliHouse] 冰剑的魔术师将要统一世界II / Hyouken no Majutsushi ga Sekai o Suberu II - 08 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]</guid>
 			<link>https://mikanani.me/Home/Episode/891b4ee8a622b137ab00a392497cc021d27a2799</link>
 			<title>[LoliHouse] 冰剑的魔术师将要统一世界II / Hyouken no Majutsushi ga Sekai o Suberu II - 08 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]</title>
@@ -687,6 +675,18 @@
 				<pubDate>2026-12-03T21:18:00</pubDate>
 			</torrent>
 			<enclosure type="application/x-bittorrent" length="411146656" url="https://mikanani.me/Download/20261203/c9a82d5b412df2c7659add69d8b93fc5ccbc4d49.torrent"></enclosure>
+		</item>
+		<item>
+			<guid isPermaLink="false">[LoliHouse] 黑化吧！圣女大人 第二季 / 伤だらけ圣女より报复をこめて Season2 - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]</guid>
+			<link>https://mikanani.me/Home/Episode/73baeab9931ce20a3b8b691251fd1667e8a8ad98</link>
+			<title>[LoliHouse] 黑化吧！圣女大人 第二季 / 伤だらけ圣女より报复をこめて Season2 - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]</title>
+			<description>[LoliHouse] 黑化吧！圣女大人 第二季 / 伤だらけ圣女より报复をこめて Season2 - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][657.8MB]</description>
+			<torrent xmlns="https://mikanani.me/0.1/">
+				<link>https://mikanani.me/Home/Episode/73baeab9931ce20a3b8b691251fd1667e8a8ad98</link>
+				<contentLength>689753280</contentLength>
+				<pubDate>2026-12-04T18:41:00</pubDate>
+			</torrent>
+			<enclosure type="application/x-bittorrent" length="689753280" url="https://mikanani.me/Download/20261204/73baeab9931ce20a3b8b691251fd1667e8a8ad98.torrent"></enclosure>
 		</item>
 	</channel>
 </rss>
