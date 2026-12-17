@@ -5,6 +5,18 @@
 		<link>http://mikanani.me/RSS/Classic</link>
 		<description>Mikan Project - 列表模式</description>
 		<item>
+			<guid isPermaLink="false">[Skymoon-Raws] 遭到流放的转生重骑士凭借游戏知识大开无双 / Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru - 25 [ViuTV][WEB-DL][CHT][1080p][AVC AAC]</guid>
+			<link>https://mikanani.me/Home/Episode/84678d5339b6bc1db16060659bd0ee53ff04df0f</link>
+			<title>[Skymoon-Raws] 遭到流放的转生重骑士凭借游戏知识大开无双 / Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru - 25 [ViuTV][WEB-DL][CHT][1080p][AVC AAC]</title>
+			<description>[Skymoon-Raws] 遭到流放的转生重骑士凭借游戏知识大开无双 / Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru - 25 [ViuTV][WEB-DL][CHT][1080p][AVC AAC][576.3MB]</description>
+			<torrent xmlns="https://mikanani.me/0.1/">
+				<link>https://mikanani.me/Home/Episode/84678d5339b6bc1db16060659bd0ee53ff04df0f</link>
+				<contentLength>604294336</contentLength>
+				<pubDate>2026-12-18T01:25:00</pubDate>
+			</torrent>
+			<enclosure type="application/x-bittorrent" length="604294336" url="https://mikanani.me/Download/20261218/84678d5339b6bc1db16060659bd0ee53ff04df0f.torrent"></enclosure>
+		</item>
+		<item>
 			<guid isPermaLink="false">[ANi]  冰剑的魔术师将要统一世界 2 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]</guid>
 			<link>https://mikanani.me/Home/Episode/3b7f543859441b485159ef8ad722f52efda1ec04</link>
 			<title>[ANi]  冰剑的魔术师将要统一世界 2 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]</title>
@@ -1191,18 +1203,6 @@
 				<pubDate>2026-12-16T18:17:43.833518</pubDate>
 			</torrent>
 			<enclosure type="application/x-bittorrent" length="347078656" url="https://mikanani.me/Download/20261216/c3b62b078d6173ab1dfba78177edda1e8e3cdc81.torrent"></enclosure>
-		</item>
-		<item>
-			<guid isPermaLink="false">[Prejudice-Studio] 转生哥布林有问题吗？ Tensei Goblin Dakedo Shitsumon Aru - 04 [B-Intl WEB-DL 1080P AVC 8Bit AAC MKV][简繁内封]</guid>
-			<link>https://mikanani.me/Home/Episode/b8c2d753f620abc9537900ecbbde880a6e257c9c</link>
-			<title>[Prejudice-Studio] 转生哥布林有问题吗？ Tensei Goblin Dakedo Shitsumon Aru - 04 [B-Intl WEB-DL 1080P AVC 8Bit AAC MKV][简繁内封]</title>
-			<description>[Prejudice-Studio] 转生哥布林有问题吗？ Tensei Goblin Dakedo Shitsumon Aru - 04 [B-Intl WEB-DL 1080P AVC 8Bit AAC MKV][简繁内封][253.6 MB]</description>
-			<torrent xmlns="https://mikanani.me/0.1/">
-				<link>https://mikanani.me/Home/Episode/b8c2d753f620abc9537900ecbbde880a6e257c9c</link>
-				<contentLength>265918880</contentLength>
-				<pubDate>2026-12-16T18:17:25.545726</pubDate>
-			</torrent>
-			<enclosure type="application/x-bittorrent" length="265918880" url="https://mikanani.me/Download/20261216/b8c2d753f620abc9537900ecbbde880a6e257c9c.torrent"></enclosure>
 		</item>
 	</channel>
 </rss>
