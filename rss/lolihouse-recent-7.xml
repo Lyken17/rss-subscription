@@ -676,5 +676,29 @@
 			</torrent>
 			<enclosure type="application/x-bittorrent" length="738616960" url="https://mikanani.me/Download/20261222/616d82e10b2d49c9df399bd51f6a7ac2f21b6157.torrent"></enclosure>
 		</item>
+		<item>
+			<guid isPermaLink="false">[LoliHouse] PSYREN -决战游戏- / PSYЯEN - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]</guid>
+			<link>https://mikanani.me/Home/Episode/94cb2470648d7c128e70afcb3bd76d54baefbb0a</link>
+			<title>[LoliHouse] PSYREN -决战游戏- / PSYЯEN - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]</title>
+			<description>[LoliHouse] PSYREN -决战游戏- / PSYЯEN - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][1.4GB]</description>
+			<torrent xmlns="https://mikanani.me/0.1/">
+				<link>https://mikanani.me/Home/Episode/94cb2470648d7c128e70afcb3bd76d54baefbb0a</link>
+				<contentLength>1503238528</contentLength>
+				<pubDate>2026-12-22T09:21:00</pubDate>
+			</torrent>
+			<enclosure type="application/x-bittorrent" length="1503238528" url="https://mikanani.me/Download/20261222/94cb2470648d7c128e70afcb3bd76d54baefbb0a.torrent"></enclosure>
+		</item>
+		<item>
+			<guid isPermaLink="false">[LoliHouse] 转生哥布林有问题吗？ / Tensei Goblin dakedo Shitsumon Aru? - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]</guid>
+			<link>https://mikanani.me/Home/Episode/49d89ce1deadb622e405cd7699f230a768ba0a8f</link>
+			<title>[LoliHouse] 转生哥布林有问题吗？ / Tensei Goblin dakedo Shitsumon Aru? - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]</title>
+			<description>[LoliHouse] 转生哥布林有问题吗？ / Tensei Goblin dakedo Shitsumon Aru? - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END][430MB]</description>
+			<torrent xmlns="https://mikanani.me/0.1/">
+				<link>https://mikanani.me/Home/Episode/49d89ce1deadb622e405cd7699f230a768ba0a8f</link>
+				<contentLength>450887680</contentLength>
+				<pubDate>2026-12-22T08:35:00</pubDate>
+			</torrent>
+			<enclosure type="application/x-bittorrent" length="450887680" url="https://mikanani.me/Download/20261222/49d89ce1deadb622e405cd7699f230a768ba0a8f.torrent"></enclosure>
+		</item>
 	</channel>
 </rss>
