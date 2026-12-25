@@ -736,5 +736,17 @@
 			</torrent>
 			<enclosure type="application/x-bittorrent" length="698666176" url="https://mikanani.me/Download/20261225/fc428f7d4e304bbd710aed3805afb8733084ffe3.torrent"></enclosure>
 		</item>
+		<item>
+			<guid isPermaLink="false">[SweetSub&amp;LoliHouse] 冰之城墙 / Koori no Jouheki - 27 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]</guid>
+			<link>https://mikanani.me/Home/Episode/ba72fbd376eb98a420a2d9f5ea8186ccabe85a0d</link>
+			<title>[SweetSub&amp;LoliHouse] 冰之城墙 / Koori no Jouheki - 27 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]</title>
+			<description>[SweetSub&amp;LoliHouse] 冰之城墙 / Koori no Jouheki - 27 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END][403.91 MB]</description>
+			<torrent xmlns="https://mikanani.me/0.1/">
+				<link>https://mikanani.me/Home/Episode/ba72fbd376eb98a420a2d9f5ea8186ccabe85a0d</link>
+				<contentLength>423530336</contentLength>
+				<pubDate>2026-12-26T02:37:01.699</pubDate>
+			</torrent>
+			<enclosure type="application/x-bittorrent" length="423530336" url="https://mikanani.me/Download/20261226/ba72fbd376eb98a420a2d9f5ea8186ccabe85a0d.torrent"></enclosure>
+		</item>
 	</channel>
 </rss>
